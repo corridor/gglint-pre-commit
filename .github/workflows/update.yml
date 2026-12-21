@@ -1,4 +1,4 @@
-# Publishes each gglint release here. Every half hour it looks up gglint's newest version on
+# Publishes each gglint release here. Once a day it looks up gglint's newest version on
 # PyPI and, if this repository has no tag for it yet, writes its hooks with the script from
 # that release (pre-commit/build.py in corridor/gglint), commits them and tags the commit
 # with the version. Run it from the Actions tab to publish a release at once.
@@ -7,7 +7,7 @@ name: Update
 
 on:
   schedule:
-    - cron: "13,43 * * * *"
+    - cron: "13 6 * * *"
   workflow_dispatch:
 
 permissions:
